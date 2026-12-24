@@ -23,7 +23,7 @@ Dit ultieme workstation- en servermoederbord is gebouwd om AMD Ryzen Threadrippe
 * **Netwerk & Beheer:** Dubbele 10Gb LAN + BMC (IPMI)
 
 **Bron van de afbeelding**  
-![WRX90E](assets/1_ASUS_PRO_WS_WRX90E_SAGE_SE.png)
+![WRX90E](assets/product-workstation-wrx90.png)
 
 ---
 
@@ -44,7 +44,7 @@ De ASUS PRO WS TRX50-SAGE WIFI is speciaal ontworpen voor enthousiastelingen en 
 * **Netwerk:** 10Gb LAN + 2.5Gb LAN & Wi-Fi
 
 **Bron van de afbeelding**  
-![alt text](assets/2_ASUS_PRO_WS_TRX50_SAGE_WIFI.png)
+![TRX50](assets/product-workstation-trx50.png)
 
 ---
 
@@ -65,7 +65,7 @@ Waar de meeste server- en workstationchipsets vergrendeld zijn, biedt dit moeder
 * **Netwerk & Beheer:** Dubbele Intel 2.5Gb LAN + IPMI-uitbreidingskaart
 
 **Bron van de afbeelding**  
-![alt text](assets/3_ASUS_PRO_WS_W680_ACE_IPMI.png)
+![W680](assets/product-server-w680.png)
 
 ---
 
@@ -86,7 +86,7 @@ Dit high-end consumentenmoederbord biedt vrijwel dezelfde overklokmogelijkheden 
 * **Overklok-features:** Dynamic OC Switcher & Core Flex
 
 **Bron van de afbeelding**  
-![alt text](assets/4_ASUS_ROG_STRIX_X870E_E_GAMING_WIFI7_NEO.png)
+![X870E](assets/product-gaming-x870e.png)
 
 ---
 
@@ -107,7 +107,7 @@ De ASUS ROG MAXIMUS Z890 APEX is hét referentiebord voor extreme Intel-overklok
 * **Overklok-features:** Fysieke OC-knoppen & spanningsmeetpunten
 
 **Bron van de afbeelding**  
-![alt text](assets/5_ASUS_ROG_MAXIMUS_Z890_APEX.png)
+![Z890](assets/product-overclock-z890-apex.png)
 
 ---
 
@@ -128,5 +128,38 @@ De GIGABYTE Z890 AORUS MASTER biedt een uitstekende prijs-prestatieverhouding bi
 * **Netwerk:** 10GbE LAN & Wi-Fi 7
 
 **Bron van de afbeelding**  
-![alt text](assets/6_GIGABYTE_Z890_AORUS_MASTER.png)
+![Z890_AORUS](assets/product-overclock-z890-master.png)
+
+
+## Logo
+![Main_Logo](assets/Main_logo.png)
+
+## Auteur
+Mijn naam is Sander Debeuckelaer. Ik ben eerstejaarsstudent aan de AP Hogeschool (campus Noorderplaats) en een grote computerenthousiasteling. Ik verken graag alle richtingen binnen de ICT, maar mijn specialiteit ligt bij hardware. 
+
+Mijn passie voor ICT begon op mijn twaalfde, toen ik mijn eerste pc's bouwde. Daarna heb ik twee jaar de deeltijdse richting *Datacommunicatie en netwerkinstallaties* gevolgd en heb ik anderhalf jaar deeltijds bij Alternate gewerkt, waar ik enorm veel heb geleerd.
+
+![Foto_van_Auteur](assets/ZelfFoto.png)
+
+## Styleguide
+
+Voor **VRM Vault** is gekozen voor een **Dark Theme** (donkere achtergrond met lichte tekst). Dit sluit naadloos aan bij de esthetiek van high-end pc-hardware, RGB-verlichting en donkere moederborden, terwijl de technische specificaties rustig en overzichtelijk leesbaar blijven.
+
+### Kleurenpalet
+
+Het kleurenpalet is samengesteld met behulp van [Coolors](https://coolors.co "Coolors color palette generator").:
+
+| Kleurrol | Lichter | Normaal | Donkerder | Toepassing |
+| :--- | :--- | :--- | :--- | :--- |
+| **background-color** | `#28303A` | `#1E242B` | `#14181D` | Achtergrond van de pagina (`normaal`), productkaarten (`lichter`) en footer/navbar (`donkerder`). |
+| **text-color** | `#FFFFFF` | `#F8FAFC` | `#CBD5E1` | Hoofdtitels en prijzen (`lichter`/`normaal`), en secundaire tekst zoals spec-labels en omschrijvingen (`donkerder`). |
+| **primary-color** | `#7DD3FC` | `#38BDF8` | `#0284C7` | Knoppen (`normaal`), hover-status van knoppen (`lichter`) en randen (`donkerder`). |
+| **secondary-color** | `#A78BFA` | `#8B5CF6` | `#6D28D9` | Accenten zoals categorie-badges ("Workstation", "Overclocking"), iconen en subtiele highlights. |
+
+### Lettertypes
+
+Via [Google Fonts](https://google.com "Google Fonts") en [FontPair](https://fontpair.co "FontPair font combinations") is gekozen voor een moderne sans-serif lettertypes:
+
+* **Titels & Koppen:** **Space Grotesk** (Bold / SemiBold) – Een strak en technisch lettertype dat goed past bij computerhardware.
+* **Broodtekst & Specificaties:** **Inter** (Regular / Medium) – Een zeer goed leesbaar schermlettertype voor productomschrijvingen en specificaties.
 
