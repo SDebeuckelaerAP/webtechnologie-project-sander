@@ -127,7 +127,6 @@ td {
   font-weight: 600;
 }
 
-/* Desktop (Deelopdracht 3) */
 @media (min-width: 768px) {
   .product-detail {
     padding: 2rem 1.5rem;
@@ -139,10 +138,12 @@ td {
 
   .back-link {
     grid-column: 1 / -1;
+    order: 0;
     margin-bottom: 0;
   }
 
   figure {
+    order: 0;
     margin-bottom: 0;
   }
 
@@ -150,8 +151,19 @@ td {
     max-height: 420px;
   }
 
+  figcaption {
+    text-align: left;
+  }
+
   .detail-content {
     display: flex;
     flex-direction: column;
+    order: 0;
+  }
+
+  .detail-top,
+  .detail-story,
+  .detail-specs {
+    order: 0;
   }
 }
