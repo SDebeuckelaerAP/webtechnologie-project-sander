@@ -1,11 +1,279 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shop</title>
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop | VRM Vault</title>
+    <link rel="icon" href="assets/Logo.png" type="image/png" />
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./css/general.css" />
+    <link rel="stylesheet" href="./css/shop.css" />
+  </head>
+  <body>
+    <header>
+      <h1>
+        <a href="./index.html">
+          <img src="./assets/Nav_Logo.png" alt="VRM Vault Logo" />
+        </a>
+      </h1>
+      <nav>
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./shop.html" class="active">Shop</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="shop-header">
+        <span class="eyebrow">Assortiment</span>
+        <h2>Onze Moederborden</h2>
+      </section>
+
+      <div class="shop-layout">
+        <aside class="shop-sidebar">
+          <div class="sidebar-box">
+            <h3>Winkelmandje</h3>
+            <p>Je winkelmandje is momenteel leeg.</p>
+          </div>
+          <div class="sidebar-box">
+            <h3>Wishlist</h3>
+            <p>Nog geen favoriete moederborden opgeslagen.</p>
+          </div>
+        </aside>
+
+        <section class="catalog">
+          <h3>Alle producten (6)</h3>
+          <div class="shop-grid">
+            <article class="shop-card">
+              <a href="product-wrx90.html">
+                <div
+                  class="shop-card-img"
+                  style="
+                    background-image: url(&quot;assets/product-workstation-wrx90.png&quot;);
+                  "
+                  role="img"
+                  aria-label="ASUS PRO WS WRX90E-SAGE SE"
+                ></div>
+              </a>
+              <div class="shop-card-top">
+                <h4>
+                  <a href="product-wrx90.html">ASUS PRO WS WRX90E-SAGE SE</a>
+                </h4>
+                <span class="price">€ 1.449,00</span>
+              </div>
+              <p>
+                Workstation- en serverbord met 32+3+3+3 power stages en actieve
+                VRM-koeling voor sTR5.
+              </p>
+              <div class="card-actions">
+                <button
+                  type="button"
+                  class="btn-wishlist"
+                  data-id="1"
+                  aria-label="Toevoegen aan wishlist"
+                >
+                  &#9825;
+                </button>
+                <button type="button" class="btn-cart" data-id="1">
+                  In winkelmandje
+                </button>
+              </div>
+            </article>
+
+            <article class="shop-card">
+              <a href="product-trx50.html">
+                <div
+                  class="shop-card-img"
+                  style="
+                    background-image: url(&quot;assets/product-workstation-trx50.png&quot;);
+                  "
+                  role="img"
+                  aria-label="ASUS PRO WS TRX50-SAGE WIFI"
+                ></div>
+              </a>
+              <div class="shop-card-top">
+                <h4>
+                  <a href="product-trx50.html">ASUS PRO WS TRX50-SAGE WIFI</a>
+                </h4>
+                <span class="price">€ 899,00</span>
+              </div>
+              <p>
+                Compact CEB workstationbord met zware actief gekoelde VRM voor
+                Ryzen Threadripper.
+              </p>
+              <div class="card-actions">
+                <button
+                  type="button"
+                  class="btn-wishlist"
+                  data-id="2"
+                  aria-label="Toevoegen aan wishlist"
+                >
+                  &#9825;
+                </button>
+                <button type="button" class="btn-cart" data-id="2">
+                  In winkelmandje
+                </button>
+              </div>
+            </article>
+
+            <article class="shop-card">
+              <a href="product-w680.html">
+                <div
+                  class="shop-card-img"
+                  style="
+                    background-image: url(&quot;assets/product-server-w680.png&quot;);
+                  "
+                  role="img"
+                  aria-label="ASUS PRO WS W680-ACE IPMI"
+                ></div>
+              </a>
+              <div class="shop-card-top">
+                <h4>
+                  <a href="product-w680.html">ASUS PRO WS W680-ACE IPMI</a>
+                </h4>
+                <span class="price">€ 559,00</span>
+              </div>
+              <p>
+                Overklokbaar Intel W680 serverbord met DDR5 ECC en aparte
+                IPMI-beheerkaart.
+              </p>
+              <div class="card-actions">
+                <button
+                  type="button"
+                  class="btn-wishlist"
+                  data-id="3"
+                  aria-label="Toevoegen aan wishlist"
+                >
+                  &#9825;
+                </button>
+                <button type="button" class="btn-cart" data-id="3">
+                  In winkelmandje
+                </button>
+              </div>
+            </article>
+
+            <article class="shop-card">
+              <a href="product-x870e.html">
+                <div
+                  class="shop-card-img"
+                  style="
+                    background-image: url(&quot;assets/product-gaming-x870e.png&quot;);
+                  "
+                  role="img"
+                  aria-label="ASUS ROG STRIX X870E-E GAMING WIFI7 NEO"
+                ></div>
+              </a>
+              <div class="shop-card-top">
+                <h4>
+                  <a href="product-x870e.html"
+                    >ASUS ROG STRIX X870E-E GAMING WIFI7 NEO</a
+                  >
+                </h4>
+                <span class="price">€ 469,00</span>
+              </div>
+              <p>
+                18+2+2 stroomvoorziening (110A) met Dynamic OC Switcher voor AMD
+                AM5.
+              </p>
+              <div class="card-actions">
+                <button
+                  type="button"
+                  class="btn-wishlist"
+                  data-id="4"
+                  aria-label="Toevoegen aan wishlist"
+                >
+                  &#9825;
+                </button>
+                <button type="button" class="btn-cart" data-id="4">
+                  In winkelmandje
+                </button>
+              </div>
+            </article>
+
+            <article class="shop-card">
+              <a href="product-z890-apex.html">
+                <div
+                  class="shop-card-img"
+                  style="
+                    background-image: url(&quot;assets/product-overclock-z890-apex.png&quot;);
+                  "
+                  role="img"
+                  aria-label="ASUS ROG MAXIMUS Z890 APEX"
+                ></div>
+              </a>
+              <div class="shop-card-top">
+                <h4>
+                  <a href="product-z890-apex.html"
+                    >ASUS ROG MAXIMUS Z890 APEX</a
+                  >
+                </h4>
+                <span class="price">€ 489,00</span>
+              </div>
+              <p>
+                Extreem overklokbord met 2 DDR5-slots voor wereldrecords tot
+                boven 9000 MT/s.
+              </p>
+              <div class="card-actions">
+                <button
+                  type="button"
+                  class="btn-wishlist"
+                  data-id="5"
+                  aria-label="Toevoegen aan wishlist"
+                >
+                  &#9825;
+                </button>
+                <button type="button" class="btn-cart" data-id="5">
+                  In winkelmandje
+                </button>
+              </div>
+            </article>
+
+            <article class="shop-card">
+              <a href="product-z890-master.html">
+                <div
+                  class="shop-card-img"
+                  style="
+                    background-image: url(&quot;assets/product-overclock-z890-master.png&quot;);
+                  "
+                  role="img"
+                  aria-label="GIGABYTE Z890 AORUS MASTER"
+                ></div>
+              </a>
+              <div class="shop-card-top">
+                <h4>
+                  <a href="product-z890-master.html"
+                    >GIGABYTE Z890 AORUS MASTER</a
+                  >
+                </h4>
+                <span class="price">€ 379,00</span>
+              </div>
+              <p>
+                Krachtige 18+1+2 VRM met heatpipe-koeling en DDR5-ondersteuning
+                tot 9500 MT/s.
+              </p>
+              <div class="card-actions">
+                <button
+                  type="button"
+                  class="btn-wishlist"
+                  data-id="6"
+                  aria-label="Toevoegen aan wishlist"
+                >
+                  &#9825;
+                </button>
+                <button type="button" class="btn-cart" data-id="6">
+                  In winkelmandje
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 VRM Vault — Sander Debeuckelaer (AP Hogeschool)</p>
+    </footer>
+  </body>
 </html>

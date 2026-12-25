@@ -49,13 +49,23 @@
   padding: 1rem;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.85rem;
+}
+
+/* Mobiel: foto links, tekst rechts (zoals wireframe pagina 5) */
+.shop-card-body {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.shop-card-body > a {
+  flex-shrink: 0;
 }
 
 .shop-card-img {
-  width: 100%;
-  aspect-ratio: 1 / 1;
-  max-height: 240px;
+  width: 96px;
+  height: 96px;
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
@@ -63,15 +73,20 @@
   border-radius: 6px;
 }
 
+.shop-card-content {
+  flex: 1;
+}
+
 .shop-card-top {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   gap: 0.5rem;
+  margin-bottom: 0.35rem;
 }
 
 .shop-card-top h4 {
-  font-size: 1.05rem;
+  font-size: 1rem;
 }
 
 .shop-card-top .price {
@@ -81,23 +96,28 @@
   white-space: nowrap;
 }
 
-.shop-card p {
-  font-size: 0.9rem;
+.shop-card-content p {
+  font-size: 0.85rem;
   color: var(--text-dark);
 }
 
 .card-actions {
   display: flex;
+  justify-content: space-between;
+  align-items: center;
   gap: 0.5rem;
-  margin-top: auto;
 }
 
 .btn-wishlist {
   background-color: var(--bg-normal);
   border: 1px solid var(--secondary-normal);
   color: var(--secondary-light);
-  padding: 0.6rem 0.9rem;
-  border-radius: 6px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   font-size: 1.1rem;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
@@ -108,16 +128,78 @@
 }
 
 .btn-cart {
-  flex: 1;
   background-color: var(--primary-normal);
   color: var(--bg-dark);
   font-family: var(--font-heading);
   font-weight: 700;
-  padding: 0.6rem 1rem;
-  border-radius: 6px;
+  padding: 0.6rem 1.25rem;
+  border-radius: 20px;
   transition: background-color 0.2s ease;
 }
 
 .btn-cart:hover {
   background-color: var(--primary-light);
+}
+
+@media (min-width: 768px) {
+  .shop-header {
+    width: 100%;
+    padding: 2rem 1.5rem 1rem;
+  }
+
+  .shop-layout {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 0 1.5rem;
+  }
+
+  .catalog {
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+  }
+
+  .shop-sidebar {
+    order: 2;
+    width: 280px;
+    flex-shrink: 0;
+    margin: 0;
+  }
+
+  .shop-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .shop-card {
+    flex: 0 1 calc((100% - 2rem) / 3);
+    min-width: 0;
+  }
+
+  .shop-card-body {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .shop-card-img {
+    width: 100%;
+    height: 180px;
+  }
+
+  .shop-card-top {
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+
+  .shop-card-top h4 {
+    font-size: 0.95rem;
+  }
+
+  .btn-cart {
+    padding: 0.55rem 0.85rem;
+    font-size: 0.85rem;
+  }
 }

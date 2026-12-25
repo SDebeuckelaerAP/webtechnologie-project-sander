@@ -1,3 +1,29 @@
 .contact-placeholder {
   padding: 2rem 1rem;
 }
+.contact-page {
+  padding: 2rem 1rem;
+}
+
+.confirmation-message {
+  background-color: var(--bg-light);
+  border-left: 4px solid var(--primary-normal);
+  padding: 1.25rem;
+  border-radius: 8px;
+}
+
+.confirmation-message h2 {
+  font-size: 1.3rem;
+  color: var(--primary-light);
+  margin-bottom: 0.4rem;
+}
+
+.confirmation-message p {
+  color: var(--text-dark);
+}
+
+@media (min-width: 768px) {
+  .contact-page {
+    padding: 2rem 1.5rem;
+  }
+}

@@ -1,14 +1,150 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homepage</title>
-    <link rel="stylesheet" href="./css/normalize.css">
-    <link rel="stylesheet" href="./css/general.css">
-    <link rel="stylesheet" href="./css/home.css">
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VRM Vault | High-End Overclocking Moederborden</title>
+    <link rel="icon" href="./assets/Logo.png" type="image/png" />
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./css/general.css" />
+    <link rel="stylesheet" href="./css/home.css" />
+  </head>
+  <body>
+    <header>
+      <h1>
+        <a href="./index.html">
+          <img src="./assets/Nav_Logo.png" alt="VRM Vault Logo" />
+        </a>
+      </h1>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="home-left">
+        <section class="intro">
+          <span class="eyebrow">High-End Hardware &amp; OC</span>
+          <h2>Maximale stabiliteit voor elke megahertz.</h2>
+          <p>
+            Deze webshop richt zich op high-end moederborden met superieure
+            VRM's en uitstekende koeling. Ideaal voor gamers en
+            enthousiastelingen die hun processor en geheugen stabiel willen
+            overklokken zonder compromissen.
+          </p>
+          <a href="./shop.html" class="btn-cta">Bekijk alle moederborden</a>
+        </section>
+
+        <section class="bio">
+          <div class="bio-header">
+            <img
+              src="./assets/ZelfFoto.png"
+              alt="Foto van Sander Debeuckelaer"
+            />
+            <div>
+              <h2>Sander Debeuckelaer</h2>
+              <span class="bio-subtitle"
+                >Oprichter &amp; Hardware Specialist</span
+              >
+            </div>
+          </div>
+          <p>
+            Mijn naam is Sander Debeuckelaer. Ik ben eerstejaarsstudent aan de
+            AP Hogeschool (campus Noorderplaats) en een grote
+            computerenthousiasteling. Ik verken graag alle richtingen binnen de
+            ICT, maar mijn specialiteit ligt bij hardware.
+          </p>
+          <p>
+            Mijn passie voor ICT begon op mijn twaalfde, toen ik mijn eerste
+            pc's bouwde. Daarna heb ik twee jaar de deeltijdse richting
+            Datacommunicatie en netwerkinstallaties gevolgd en anderhalf jaar
+            deeltijds bij Alternate gewerkt.
+          </p>
+        </section>
+      </div>
+
+      <section class="bestsellers">
+        <h2>Best verkochte producten</h2>
+        <div class="product-list">
+          <article class="product-card featured-card">
+            <a href="product-x870e.html">
+              <div
+                class="product-thumb"
+                style="
+                  background-image: url('./assets/product-gaming-x870e.png');
+                "
+                role="img"
+                aria-label="ASUS ROG STRIX X870E-E GAMING WIFI7 NEO"
+              ></div>
+              <div class="product-info">
+                <span class="badge">Klant favoriet</span>
+                <div class="product-header">
+                  <h3>ASUS ROG STRIX X870E-E</h3>
+                  <span class="price">€ 469,00</span>
+                </div>
+                <p>
+                  18+2+2 power stages (110A) en Dynamic OC Switcher voor AMD
+                  AM5.
+                </p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product-card">
+            <a href="product-z890-apex.html">
+              <div
+                class="product-thumb"
+                style="
+                  background-image: url('./assets/product-overclock-z890-apex.png');
+                "
+                role="img"
+                aria-label="ASUS ROG MAXIMUS Z890 APEX"
+              ></div>
+              <div class="product-info">
+                <div class="product-header">
+                  <h3>ASUS ROG MAXIMUS Z890 APEX</h3>
+                  <span class="price">€ 489,00</span>
+                </div>
+                <p>
+                  Hét referentiebord voor extreme Intel-overklokkers (9000+ MT/s
+                  DDR5).
+                </p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product-card">
+            <a href="product-wrx90.html">
+              <div
+                class="product-thumb"
+                style="
+                  background-image: url('./assets/product-workstation-wrx90.png');
+                "
+                role="img"
+                aria-label="ASUS PRO WS WRX90E-SAGE SE"
+              ></div>
+              <div class="product-info">
+                <div class="product-header">
+                  <h3>ASUS PRO WS WRX90E-SAGE SE</h3>
+                  <span class="price">€ 1.449,00</span>
+                </div>
+                <p>
+                  32+3+3+3 power stages met actieve koeling voor Threadripper
+                  PRO.
+                </p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 VRM Vault — Sander Debeuckelaer (AP Hogeschool)</p>
+    </footer>
+  </body>
 </html>
