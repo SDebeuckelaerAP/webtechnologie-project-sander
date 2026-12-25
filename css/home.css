@@ -1,0 +1,146 @@
+.intro {
+  padding: 2rem 1rem;
+  background-color: var(--bg-dark);
+  border-bottom: 1px solid var(--bg-light);
+}
+
+.intro h2 {
+  font-size: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.intro p {
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+}
+
+.btn-cta {
+  display: inline-block;
+  background-color: var(--primary-normal);
+  color: var(--bg-dark);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-cta:hover {
+  background-color: var(--primary-light);
+}
+
+.bestsellers {
+  padding: 2rem 1rem;
+}
+
+.bestsellers h2 {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.product-card a {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: var(--bg-light);
+  padding: 0.9rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.product-card a:hover {
+  border-color: var(--primary-dark);
+}
+
+/* Verborgen op mobiel, zichtbaar op desktop in deelopdracht 3 */
+.product-card .badge {
+  display: none;
+}
+
+.product-thumb {
+  width: 90px;
+  height: 90px;
+  flex-shrink: 0;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: var(--bg-normal);
+  border-radius: 6px;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.product-header h3 {
+  font-size: 0.95rem;
+}
+
+.price {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--primary-normal);
+  white-space: nowrap;
+  font-size: 0.95rem;
+}
+
+.product-info p {
+  font-size: 0.85rem;
+  color: var(--text-dark);
+}
+
+.bio {
+  background-color: var(--bg-light);
+  padding: 2rem 1rem;
+  margin: 0 1rem;
+  border-radius: 8px;
+}
+
+.bio-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.bio-header img {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--secondary-normal);
+}
+
+.bio-header h2 {
+  font-size: 1.2rem;
+}
+
+.bio-subtitle {
+  font-size: 0.85rem;
+  color: var(--primary-light);
+}
+
+.bio p {
+  color: var(--text-dark);
+  font-size: 0.92rem;
+  margin-bottom: 0.75rem;
+}
+
+.bio p:last-child {
+  margin-bottom: 0;
+}
