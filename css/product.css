@@ -1,8 +1,11 @@
 .product-detail {
   padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
 }
 
 .back-link {
+  order: 1;
   display: inline-block;
   color: var(--primary-normal);
   font-size: 0.9rem;
@@ -10,7 +13,20 @@
   margin-bottom: 1rem;
 }
 
-.product-detail .badge {
+.back-link:hover {
+  color: var(--primary-light);
+}
+
+.detail-content {
+  display: contents;
+}
+
+.detail-top {
+  order: 2;
+  margin-bottom: 1.25rem;
+}
+
+.detail-top .badge {
   margin-bottom: 0.5rem;
 }
 
@@ -19,7 +35,6 @@
   justify-content: space-between;
   align-items: flex-start;
   gap: 0.75rem;
-  margin-bottom: 1.25rem;
 }
 
 .detail-header h2 {
@@ -35,6 +50,7 @@
 }
 
 figure {
+  order: 3;
   background-color: var(--bg-light);
   padding: 1rem;
   border-radius: 8px;
@@ -54,9 +70,14 @@ figcaption {
   color: var(--text-dark);
 }
 
-.detail-story,
-.detail-specs {
+.detail-story {
+  order: 4;
   margin-bottom: 1.75rem;
+}
+
+.detail-specs {
+  order: 5;
+  margin-bottom: 1rem;
 }
 
 .detail-story h3,
@@ -70,24 +91,25 @@ figcaption {
   color: var(--text-dark);
 }
 
+/* Specificatietabel */
 table {
   width: 100%;
   border-collapse: collapse;
   background-color: var(--bg-light);
+  border: 1px solid var(--primary-dark);
   border-radius: 8px;
   overflow: hidden;
 }
 
 tr {
-  border-bottom: 1px solid var(--bg-normal);
+  border-bottom: 1px dashed var(--bg-normal);
 }
 
 tr:last-child {
   border-bottom: none;
 }
 
-th,
-td {
+th, td {
   padding: 0.75rem 0.9rem;
   font-size: 0.9rem;
 }
@@ -104,6 +126,8 @@ td {
   color: var(--text-light);
   font-weight: 600;
 }
+
+/* Desktop (Deelopdracht 3) */
 @media (min-width: 768px) {
   .product-detail {
     padding: 2rem 1.5rem;
@@ -124,5 +148,10 @@ td {
 
   figure img {
     max-height: 420px;
+  }
+
+  .detail-content {
+    display: flex;
+    flex-direction: column;
   }
 }
