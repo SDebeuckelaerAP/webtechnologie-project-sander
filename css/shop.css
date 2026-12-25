@@ -52,7 +52,6 @@
   gap: 0.85rem;
 }
 
-/* Mobiel: foto links, tekst rechts (zoals wireframe pagina 5) */
 .shop-card-body {
   display: flex;
   align-items: center;

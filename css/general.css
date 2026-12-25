@@ -185,7 +185,6 @@ footer {
     padding: 0;
   }
 
-  /* Grid: 1 breed kaartje bovenaan, 2 even brede kaartjes eronder */
   .product-list {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -196,7 +195,6 @@ footer {
     grid-column: 1 / -1;
   }
 
-  /* Titel en korte beschrijving over de foto */
   .product-card a {
     position: relative;
     display: block;
