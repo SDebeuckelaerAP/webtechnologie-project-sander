@@ -1,55 +1,85 @@
 <!doctype html>
-<html lang="en">
+<html lang="nl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>contact</title>
+    <title>Contact | VRM Vault</title>
+    <link rel="icon" href="./assets/Logo.png" type="image/png" />
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./css/general.css" />
+    <link rel="stylesheet" href="./css/contact.css" />
   </head>
   <body>
-    <!doctype html>
-    <html lang="nl">
-      <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Contact | VRM Vault</title>
-        <link rel="icon" href="./assets/Logo.png" type="image/png" />
-        <link rel="stylesheet" href="./css/normalize.css" />
-        <link rel="stylesheet" href="./css/general.css" />
-        <link rel="stylesheet" href="./css/contact.css" />
-      </head>
-      <body>
-        <header>
-          <h1>
-            <a href="./index.html">
-              <img src="./assets/Nav_Logo.png" alt="VRM Vault Logo" />
-            </a>
-          </h1>
-          <nav>
-            <ul>
-              <li><a href="./index.html">Home</a></li>
-              <li><a href="./shop.html">Shop</a></li>
-              <li><a href="./contact.html" class="active">Contact</a></li>
-            </ul>
-          </nav>
-        </header>
+    <header>
+      <h1>
+        <a href="./index.html">
+          <img src="./assets/Nav_Logo.png" alt="VRM Vault Logo" />
+        </a>
+      </h1>
+      <nav>
+        <ul>
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./shop.html">Shop</a></li>
+          <li><a href="./contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
 
-        <main class="contact-placeholder">
-          <!-- Contactformulier en kaart volgen in Deelopdracht 3, 4 en 6 -->
-          <main class="contact-page">
-            <section class="confirmation-message">
-              <h2>Bericht verzonden</h2>
-              <p>
-                Bedankt voor je bericht! We nemen zo snel mogelijk contact met
-                je op.
-              </p>
-            </section>
-          </main>
-        </main>
+    <main class="contactPage">
+      <section class="contactLocation">
+        <span class="eyebrow">Contact</span>
+        <h2>Bezoek onze winkels</h2>
 
-        <footer>
-          <p>&copy; 2026 VRM Vault — Sander Debeuckelaer (AP Hogeschool)</p>
-        </footer>
-      </body>
-    </html>
+        <div id="map" class="mapPlaceholder" role="img" aria-label="Kaart met 2 winkellocaties van VRM Vault">
+          <span>KAART - 2 WINKELLOCATIES</span>
+        </div>
+
+        <p class="storeInfo">
+          Noorderplaats 2, 2000 Antwerpen &amp; Meir 48, 2000 Antwerpen — Open ma–za van 10:00 tot 18:00
+        </p>
+      </section>
+
+      <section class="contactFormSection">
+        <h3>Stuur een bericht</h3>
+
+        <form id="contactForm" class="contactForm">
+          <div class="formRow">
+            <div class="formGroup">
+              <label for="senderName">Naam</label>
+              <input type="text" id="senderName" name="senderName" required />
+            </div>
+
+            <div class="formGroup">
+              <label for="senderEmail">E-mail</label>
+              <input type="email" id="senderEmail" name="senderEmail" required />
+            </div>
+          </div>
+
+          <div class="formGroup">
+            <label for="recipient">Sturen naar</label>
+            <select id="recipient" name="recipient" required>
+              <option value="websitebouwer">Websitebouwer (Sander Debeuckelaer)</option>
+              <option value="winkelbeheerder">Verantwoordelijke van de webshop</option>
+            </select>
+          </div>
+
+          <div class="formGroup">
+            <label for="message">Jouw bericht</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+
+          <button type="submit" class="btnSubmit">Bericht versturen</button>
+        </form>
+
+        <div id="confirmationMessage" class="confirmationMessage">
+          <h4>Bericht verzonden</h4>
+          <p>Bedankt voor je bericht! We nemen zo snel mogelijk contact met je op.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 VRM Vault — Sander Debeuckelaer (AP Hogeschool)</p>
+    </footer>
   </body>
 </html>
