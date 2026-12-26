@@ -4128,3 +4128,638 @@
 {"ts":"2026-12-26T15:04:00.950Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c329","url":"http://localhost:5500/shop.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
 {"ts":"2026-12-26T15:05:21.229Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c327"}}
 {"ts":"2026-12-26T15:05:21.230Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c326"}}
+{"ts":"2026-12-26T15:15:32.435Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:15:32.435Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:15:32.450Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/shop.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:32.456Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c329"}}
+{"ts":"2026-12-26T15:15:32.475Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:32.476Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:32.477Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/shop.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:32.478Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:32.480Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/shop.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:32.610Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-wrx90.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:32.610Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-trx50.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:32.610Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-server-w680.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:32.964Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-gaming-x870e.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:32.967Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-apex.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:32.967Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-master.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:32.968Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c330","url":"http://localhost:5500/shop.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:15:32.995Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:56.941Z","session":"20261225-111941","kind":"file_change","data":{"path":"css/contact.css","ext":"css","change":"modify"}}
+{"ts":"2026-12-26T15:15:56.941Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"css/contact.css","reload_type":"css"}}
+{"ts":"2026-12-26T15:15:56.953Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/shop.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:56.957Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c330"}}
+{"ts":"2026-12-26T15:15:56.972Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:56.972Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:56.972Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/shop.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:56.973Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:56.977Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/shop.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:57.134Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-wrx90.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:57.134Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-trx50.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:57.134Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-server-w680.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:57.170Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-gaming-x870e.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:57.170Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-apex.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:57.170Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-master.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:15:57.170Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c331","url":"http://localhost:5500/shop.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:15:57.185Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:17.458Z","session":"20261225-111941","kind":"file_change","data":{"path":"js/contact.js","ext":"js","change":"create"}}
+{"ts":"2026-12-26T15:16:17.458Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"js/contact.js","reload_type":"full"}}
+{"ts":"2026-12-26T15:16:17.467Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/shop.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:17.470Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c331"}}
+{"ts":"2026-12-26T15:16:17.487Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:17.487Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:17.487Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/shop.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:17.489Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:17.492Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/shop.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:17.608Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-trx50.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:17.608Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-wrx90.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:17.608Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-server-w680.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:17.646Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-apex.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:17.647Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-gaming-x870e.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:17.647Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-master.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:17.649Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c332","url":"http://localhost:5500/shop.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:16:17.669Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:20.885Z","session":"20261225-111941","kind":"file_change","data":{"path":"js/contact.js","ext":"js","change":"modify"}}
+{"ts":"2026-12-26T15:16:20.885Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"js/contact.js","reload_type":"full"}}
+{"ts":"2026-12-26T15:16:20.898Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/shop.html","status":304,"duration_ms":1}}
+{"ts":"2026-12-26T15:16:20.903Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c332"}}
+{"ts":"2026-12-26T15:16:20.918Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:20.918Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:20.919Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/shop.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:20.919Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:20.923Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/shop.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:21.037Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-wrx90.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:21.037Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-trx50.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:21.038Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-server-w680.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:21.085Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-gaming-x870e.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:21.085Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-apex.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:21.085Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-master.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:21.086Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c333","url":"http://localhost:5500/shop.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:16:21.100Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:27.308Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":1}}
+{"ts":"2026-12-26T15:16:27.334Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:27.334Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:27.334Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:27.336Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:27.336Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:27.486Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c334","url":"http://localhost:5500/contact.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:16:27.515Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught ReferenceError: L is not defined","source":"http://localhost:5500/js/contact.js","line":1,"col":13,"stack":"ReferenceError: L is not defined\n    at http://localhost:5500/js/contact.js:1:13"}}
+{"ts":"2026-12-26T15:16:33.650Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:33.656Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c334"}}
+{"ts":"2026-12-26T15:16:33.675Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:33.676Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:33.678Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:33.678Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:33.678Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:33.854Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c335","url":"http://localhost:5500/contact.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:16:33.881Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught ReferenceError: L is not defined","source":"http://localhost:5500/js/contact.js","line":1,"col":13,"stack":"ReferenceError: L is not defined\n    at http://localhost:5500/js/contact.js:1:13"}}
+{"ts":"2026-12-26T15:16:33.895Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:43.073Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:43.098Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:43.099Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:43.099Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:43.099Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:43.099Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:43.220Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c336","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:16:55.758Z","session":"20261225-111941","kind":"file_change","data":{"path":"index.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:16:55.758Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:16:55.758Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:16:55.758Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"index.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:16:55.768Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:55.775Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c336"}}
+{"ts":"2026-12-26T15:16:55.795Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:55.797Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:55.797Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:55.797Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:55.797Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:55.928Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c337","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:16:55.935Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:58.597Z","session":"20261225-111941","kind":"file_change","data":{"path":"product-trx50.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:16:58.597Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-trx50.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:16:58.597Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-trx50.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:16:58.597Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-trx50.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:16:58.607Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:58.613Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c337"}}
+{"ts":"2026-12-26T15:16:58.630Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:58.632Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:58.632Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:58.632Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:58.633Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:58.753Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c338","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:16:58.767Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:16:59.989Z","session":"20261225-111941","kind":"file_change","data":{"path":"product-trx50.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:16:59.989Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-trx50.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:16:59.989Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-trx50.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:16:59.989Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-trx50.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:00.002Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:00.008Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c338"}}
+{"ts":"2026-12-26T15:17:00.033Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:00.034Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:00.035Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:00.035Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:00.035Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:00.154Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c339","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:17:00.168Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:02.037Z","session":"20261225-111941","kind":"file_change","data":{"path":"product-w680.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:17:02.037Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-w680.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:02.037Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-w680.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:02.037Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-w680.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:02.046Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:02.052Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c339"}}
+{"ts":"2026-12-26T15:17:02.074Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:02.075Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:02.075Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:02.076Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:02.076Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:02.194Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c340","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:17:02.208Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:04.185Z","session":"20261225-111941","kind":"file_change","data":{"path":"product-wrx90.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:17:04.185Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-wrx90.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:04.185Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-wrx90.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:04.185Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-wrx90.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:04.194Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:04.199Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c340"}}
+{"ts":"2026-12-26T15:17:04.218Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:04.220Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:04.220Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:04.221Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:04.221Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:04.339Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c341","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:17:04.355Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:06.327Z","session":"20261225-111941","kind":"file_change","data":{"path":"product-x870e.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:17:06.327Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-x870e.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:06.327Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-x870e.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:06.327Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-x870e.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:06.338Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:06.341Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c341"}}
+{"ts":"2026-12-26T15:17:06.362Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:06.362Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:06.362Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:06.364Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":1}}
+{"ts":"2026-12-26T15:17:06.365Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:06.483Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c342","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:17:06.496Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:08.732Z","session":"20261225-111941","kind":"file_change","data":{"path":"product-z890-apex.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:17:08.733Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-z890-apex.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:08.733Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-z890-apex.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:08.733Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-z890-apex.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:08.741Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:08.747Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c342"}}
+{"ts":"2026-12-26T15:17:08.765Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:08.768Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:08.769Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:08.770Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:08.770Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:08.889Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c343","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:17:08.904Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:11.151Z","session":"20261225-111941","kind":"file_change","data":{"path":"product-z890-master.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:17:11.151Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-z890-master.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:11.151Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-z890-master.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:11.151Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"product-z890-master.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:11.160Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:11.168Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c343"}}
+{"ts":"2026-12-26T15:17:11.188Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:11.188Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:11.188Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:11.189Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:11.189Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:11.341Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c344","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:17:11.344Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:13.392Z","session":"20261225-111941","kind":"file_change","data":{"path":"shop.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:17:13.392Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"shop.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:13.392Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"shop.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:13.392Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"shop.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:13.404Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:13.408Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c344"}}
+{"ts":"2026-12-26T15:17:13.428Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:13.429Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:13.429Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:13.430Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:13.430Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:13.785Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c345","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:17:13.990Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught ReferenceError: L is not defined","source":"http://localhost:5500/js/contact.js","line":1,"col":13,"stack":"ReferenceError: L is not defined\n    at http://localhost:5500/js/contact.js:1:13"}}
+{"ts":"2026-12-26T15:17:14.005Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:21.091Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:17:21.091Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:21.091Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:21.091Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:21.106Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":5}}
+{"ts":"2026-12-26T15:17:21.111Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c345"}}
+{"ts":"2026-12-26T15:17:21.135Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:21.137Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:21.138Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:21.139Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:21.140Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:21.268Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c346","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:17:21.273Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:49.712Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:17:49.712Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:49.712Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:49.712Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:17:49.724Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:49.728Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c346"}}
+{"ts":"2026-12-26T15:17:49.745Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:49.747Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:49.748Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:49.750Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:50.055Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:17:50.184Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c347","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:17:50.204Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:43.084Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:18:43.084Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:43.084Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:43.084Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:43.095Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":2}}
+{"ts":"2026-12-26T15:18:43.100Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c347"}}
+{"ts":"2026-12-26T15:18:43.114Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:43.115Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:43.115Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:43.118Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:43.193Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:43.284Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c348","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:18:43.303Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:45.386Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:18:45.386Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:45.386Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:45.386Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:45.395Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:45.399Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c348"}}
+{"ts":"2026-12-26T15:18:45.413Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:45.415Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:45.415Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:45.419Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:45.499Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:45.607Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c349","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:18:45.625Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:49.417Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:18:49.417Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:49.417Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:49.417Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:49.427Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":2}}
+{"ts":"2026-12-26T15:18:49.430Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c349"}}
+{"ts":"2026-12-26T15:18:49.445Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:49.445Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:49.445Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:49.451Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:49.483Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:49.598Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c350","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:18:49.612Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:50.584Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:18:50.584Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:50.584Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:50.584Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:50.597Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:50.602Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c350"}}
+{"ts":"2026-12-26T15:18:50.619Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:50.619Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:50.620Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:50.622Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:50.660Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:50.777Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c351","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:18:50.798Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:52.121Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:18:52.121Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:52.121Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:52.121Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:18:52.133Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":2}}
+{"ts":"2026-12-26T15:18:52.137Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c351"}}
+{"ts":"2026-12-26T15:18:52.157Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:52.157Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:52.158Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:52.161Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:52.191Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:18:52.310Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c352","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:18:52.324Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:25.616Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:19:25.616Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:19:25.616Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:19:25.616Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:19:25.626Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:25.631Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c352"}}
+{"ts":"2026-12-26T15:19:25.652Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:25.654Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:25.655Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:25.659Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:25.775Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:25.807Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c353","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:19:25.837Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught ReferenceError: L is not defined","source":"http://localhost:5500/js/contact.js","line":1,"col":13,"stack":"ReferenceError: L is not defined\n    at http://localhost:5500/js/contact.js:1:13"}}
+{"ts":"2026-12-26T15:19:25.883Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:25.890Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:19:25.890Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:19:25.890Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:19:25.890Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:19:25.904Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:25.907Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c353"}}
+{"ts":"2026-12-26T15:19:25.923Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:25.923Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:25.923Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:25.927Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:25.956Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:26.073Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c354","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:19:26.084Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:30.023Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:30.027Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c354"}}
+{"ts":"2026-12-26T15:19:30.043Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:30.044Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:30.045Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:30.045Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:30.046Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:19:30.165Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c355","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:19:30.180Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:05.654Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:21:05.654Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:05.654Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:05.654Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:05.668Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:05.673Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c355"}}
+{"ts":"2026-12-26T15:21:05.697Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:05.698Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:05.699Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:05.703Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:05.826Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:05.924Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c356","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:21:05.965Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught ReferenceError: L is not defined","source":"http://localhost:5500/js/contact.js","line":1,"col":13,"stack":"ReferenceError: L is not defined\n    at http://localhost:5500/js/contact.js:1:13"}}
+{"ts":"2026-12-26T15:21:06.322Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:08.902Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:21:08.902Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:08.902Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:08.902Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:08.914Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":2}}
+{"ts":"2026-12-26T15:21:08.918Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c356"}}
+{"ts":"2026-12-26T15:21:08.931Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:08.931Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:08.932Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:08.937Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:08.986Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:09.098Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c357","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:21:09.123Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:10.690Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:21:10.690Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:10.690Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:10.690Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:10.702Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:10.706Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c357"}}
+{"ts":"2026-12-26T15:21:10.720Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:10.720Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:10.720Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:10.723Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:10.779Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:10.871Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c358","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:21:10.885Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:27.451Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:21:27.451Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:27.451Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:27.451Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:27.463Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":1}}
+{"ts":"2026-12-26T15:21:27.469Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c358"}}
+{"ts":"2026-12-26T15:21:27.487Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:27.487Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:27.487Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:27.491Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:27.541Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:27.605Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c359","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:21:27.616Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught ReferenceError: L is not defined","source":"http://localhost:5500/js/contact.js","line":1,"col":13,"stack":"ReferenceError: L is not defined\n    at http://localhost:5500/js/contact.js:1:13"}}
+{"ts":"2026-12-26T15:21:27.667Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:47.954Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:21:47.954Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:47.954Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:47.955Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:21:47.967Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":3}}
+{"ts":"2026-12-26T15:21:47.971Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c359"}}
+{"ts":"2026-12-26T15:21:47.985Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:47.988Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:47.988Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:47.990Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:48.040Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:21:48.143Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c360","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:21:48.152Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:22:21.721Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c335"}}
+{"ts":"2026-12-26T15:22:21.726Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c333"}}
+{"ts":"2026-12-26T15:26:47.131Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:26:47.131Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:26:47.151Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":1}}
+{"ts":"2026-12-26T15:26:47.156Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c360"}}
+{"ts":"2026-12-26T15:26:47.177Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:47.179Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:47.179Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:47.183Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:47.320Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:47.403Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c361","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:26:47.442Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught ReferenceError: L is not defined","source":"http://localhost:5500/js/contact.js","line":1,"col":13,"stack":"ReferenceError: L is not defined\n    at http://localhost:5500/js/contact.js:1:13"}}
+{"ts":"2026-12-26T15:26:47.840Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:47.974Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:26:47.974Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:26:47.985Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":1}}
+{"ts":"2026-12-26T15:26:47.989Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c361"}}
+{"ts":"2026-12-26T15:26:48.015Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:48.017Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:48.018Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:48.020Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:48.055Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:48.164Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c362","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:26:48.180Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:51.559Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:26:51.559Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:26:51.568Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:51.573Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c362"}}
+{"ts":"2026-12-26T15:26:51.589Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:51.589Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:51.590Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:51.594Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:51.624Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:51.729Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c363","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:26:51.748Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:54.754Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:26:54.754Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:26:54.770Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":5}}
+{"ts":"2026-12-26T15:26:54.774Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c363"}}
+{"ts":"2026-12-26T15:26:54.790Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:54.790Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:54.792Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:54.797Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:54.830Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:54.949Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c364","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:26:54.962Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:56.799Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:26:56.799Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:26:56.809Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:56.814Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c364"}}
+{"ts":"2026-12-26T15:26:56.829Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:56.830Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:56.831Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:56.832Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:56.865Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:26:56.972Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c365","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:26:56.988Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:06.009Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:27:06.009Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:27:06.021Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:06.025Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c365"}}
+{"ts":"2026-12-26T15:27:06.040Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:06.041Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:06.042Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:06.043Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:06.099Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:06.188Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c366","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:27:06.204Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:07.873Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:27:07.873Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:27:07.882Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:07.887Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c366"}}
+{"ts":"2026-12-26T15:27:07.902Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:07.902Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:07.903Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:07.905Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:07.988Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:08.057Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c367","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:27:08.081Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:19.400Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:27:19.401Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:27:19.414Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:19.420Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c367"}}
+{"ts":"2026-12-26T15:27:19.436Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:19.436Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:19.436Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:19.440Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:19.693Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:19.791Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c368","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:27:19.799Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:26.017Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:27:26.018Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:27:26.030Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:26.035Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c368"}}
+{"ts":"2026-12-26T15:27:26.054Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:26.055Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:26.056Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:26.060Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:26.114Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:26.234Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c369","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:27:26.252Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:28.295Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:27:28.295Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:27:28.314Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":10}}
+{"ts":"2026-12-26T15:27:28.319Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c369"}}
+{"ts":"2026-12-26T15:27:28.340Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:28.340Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:28.340Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:28.345Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:28.552Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:28.556Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c370","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:27:28.583Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught ReferenceError: L is not defined","source":"http://localhost:5500/js/contact.js","line":1,"col":13,"stack":"ReferenceError: L is not defined\n    at http://localhost:5500/js/contact.js:1:13"}}
+{"ts":"2026-12-26T15:27:28.618Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught SyntaxError: Identifier 'map' has already been declared","source":"http://localhost:5500/js/contact.js","line":1,"col":1,"stack":"SyntaxError: Identifier 'map' has already been declared"}}
+{"ts":"2026-12-26T15:27:28.642Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:31.172Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:27:31.172Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:27:31.190Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":8}}
+{"ts":"2026-12-26T15:27:31.194Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c370"}}
+{"ts":"2026-12-26T15:27:31.208Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:31.209Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:31.209Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:31.215Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:31.364Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:31.402Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c371","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:27:31.428Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught ReferenceError: L is not defined","source":"http://localhost:5500/js/contact.js","line":1,"col":13,"stack":"ReferenceError: L is not defined\n    at http://localhost:5500/js/contact.js:1:13"}}
+{"ts":"2026-12-26T15:27:31.456Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught SyntaxError: Identifier 'map' has already been declared","source":"http://localhost:5500/js/contact.js","line":1,"col":1,"stack":"SyntaxError: Identifier 'map' has already been declared"}}
+{"ts":"2026-12-26T15:27:31.491Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:35.807Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:27:35.807Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:27:35.827Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":10}}
+{"ts":"2026-12-26T15:27:35.831Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c371"}}
+{"ts":"2026-12-26T15:27:35.844Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:35.846Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:35.846Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:35.852Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:35.937Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:27:35.997Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c372","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:27:36.002Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught SyntaxError: Identifier 'map' has already been declared","source":"http://localhost:5500/js/contact.js","line":1,"col":1,"stack":"SyntaxError: Identifier 'map' has already been declared"}}
+{"ts":"2026-12-26T15:27:36.033Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:29.217Z","session":"20261225-111941","kind":"file_change","data":{"path":"js/contact.js","ext":"js","change":"modify"}}
+{"ts":"2026-12-26T15:28:29.217Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"js/contact.js","reload_type":"full"}}
+{"ts":"2026-12-26T15:28:29.229Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:29.235Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c372"}}
+{"ts":"2026-12-26T15:28:29.258Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:29.258Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:29.258Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:29.265Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:29.416Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:29.455Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c373","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:28:29.486Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught ReferenceError: L is not defined","source":"http://localhost:5500/js/contact.js","line":14,"col":13,"stack":"ReferenceError: L is not defined\n    at http://localhost:5500/js/contact.js:14:13"}}
+{"ts":"2026-12-26T15:28:29.620Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught SyntaxError: Identifier 'storeLocations' has already been declared","source":"http://localhost:5500/js/contact.js","line":1,"col":1,"stack":"SyntaxError: Identifier 'storeLocations' has already been declared"}}
+{"ts":"2026-12-26T15:28:29.663Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:32.881Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:32.884Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c373"}}
+{"ts":"2026-12-26T15:28:32.905Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:32.905Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:32.905Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:32.907Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:32.907Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:28:33.053Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c374","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:28:33.169Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught ReferenceError: L is not defined","source":"http://localhost:5500/js/contact.js","line":14,"col":13,"stack":"ReferenceError: L is not defined\n    at http://localhost:5500/js/contact.js:14:13"}}
+{"ts":"2026-12-26T15:28:33.241Z","session":"20261225-111941","kind":"js_error","data":{"message":"Uncaught SyntaxError: Identifier 'storeLocations' has already been declared","source":"http://localhost:5500/js/contact.js","line":1,"col":1,"stack":"SyntaxError: Identifier 'storeLocations' has already been declared"}}
+{"ts":"2026-12-26T15:28:33.256Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:04.353Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:31:04.353Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:31:04.365Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":1}}
+{"ts":"2026-12-26T15:31:04.371Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c374"}}
+{"ts":"2026-12-26T15:31:04.387Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:04.387Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:04.387Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:04.387Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:04.392Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:04.587Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c375","url":"http://localhost:5500/contact.html?senderName=sander&senderEmail=sanderdebeuckelaer01%40gmail.com&recipient=websitebouwer&message=gcgc","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:31:04.602Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:31.865Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/index.html","status":200,"duration_ms":1}}
+{"ts":"2026-12-26T15:31:31.888Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:31.888Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:31.888Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/home.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:31.889Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:31.889Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/ZelfFoto.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:32.012Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-gaming-x870e.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:32.012Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-apex.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:32.013Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-wrx90.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:31:32.026Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c376","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:34:14.915Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":1}}
+{"ts":"2026-12-26T15:34:14.972Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:34:14.972Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:34:14.972Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:34:14.972Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:34:14.974Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:34:15.141Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c377","url":"http://localhost:5500/contact.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:34:28.993Z","session":"20261225-111941","kind":"file_change","data":{"path":"js/contact.js","ext":"js","change":"modify"}}
+{"ts":"2026-12-26T15:34:28.993Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"js/contact.js","reload_type":"full"}}
+{"ts":"2026-12-26T15:34:28.993Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"js/contact.js","reload_type":"full"}}
+{"ts":"2026-12-26T15:34:28.993Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"js/contact.js","reload_type":"full"}}
+{"ts":"2026-12-26T15:34:29.021Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:34:29.028Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c377"}}
+{"ts":"2026-12-26T15:34:29.053Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:34:29.054Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:34:29.054Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:34:29.054Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:34:29.059Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:34:29.243Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c378","url":"http://localhost:5500/contact.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:34:29.471Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:34:29.523Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:35:12.757Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":1}}
+{"ts":"2026-12-26T15:35:12.771Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c378"}}
+{"ts":"2026-12-26T15:35:12.823Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:35:12.824Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:35:12.826Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:35:12.827Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:35:12.828Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:35:13.108Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c379","url":"http://localhost:5500/contact.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:35:13.134Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:35:13.172Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:36:14.077Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c376"}}
+{"ts":"2026-12-26T15:36:14.084Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c375"}}
+{"ts":"2026-12-26T15:36:53.827Z","session":"20261225-111941","kind":"file_change","data":{"path":"contact.html","ext":"html","change":"modify"}}
+{"ts":"2026-12-26T15:36:53.827Z","session":"20261225-111941","kind":"reload_trigger","data":{"path":"contact.html","reload_type":"full"}}
+{"ts":"2026-12-26T15:36:53.851Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":200,"duration_ms":1}}
+{"ts":"2026-12-26T15:36:53.859Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c379"}}
+{"ts":"2026-12-26T15:36:53.879Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:36:53.882Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:36:53.882Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:36:53.883Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:36:53.887Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/contact.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:36:54.199Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c380","url":"http://localhost:5500/contact.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:36:54.255Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:36:54.268Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}

@@ -24,6 +24,7 @@ Dit ultieme workstation- en servermoederbord is gebouwd om AMD Ryzen Threadrippe
 
 **Bron van de afbeelding**  
 ![WRX90E](assets/product-workstation-wrx90.png)
+*Bron: Gegenereerd met AI (Google Gemini)*
 
 ---
 
@@ -45,6 +46,7 @@ De ASUS PRO WS TRX50-SAGE WIFI is speciaal ontworpen voor enthousiastelingen en 
 
 **Bron van de afbeelding**  
 ![TRX50](assets/product-workstation-trx50.png)
+*Bron: Gegenereerd met AI (Google Gemini)*
 
 ---
 
@@ -66,6 +68,7 @@ Waar de meeste server- en workstationchipsets vergrendeld zijn, biedt dit moeder
 
 **Bron van de afbeelding**  
 ![W680](assets/product-server-w680.png)
+*Bron: Gegenereerd met AI (Google Gemini)*
 
 ---
 
@@ -87,6 +90,7 @@ Dit high-end consumentenmoederbord biedt vrijwel dezelfde overklokmogelijkheden 
 
 **Bron van de afbeelding**  
 ![X870E](assets/product-gaming-x870e.png)
+*Bron: Gegenereerd met AI (Google Gemini)*
 
 ---
 
@@ -108,6 +112,7 @@ De ASUS ROG MAXIMUS Z890 APEX is hét referentiebord voor extreme Intel-overklok
 
 **Bron van de afbeelding**  
 ![Z890](assets/product-overclock-z890-apex.png)
+*Bron: Gegenereerd met AI (Google Gemini)*
 
 ---
 
@@ -129,7 +134,7 @@ De GIGABYTE Z890 AORUS MASTER biedt een uitstekende prijs-prestatieverhouding bi
 
 **Bron van de afbeelding**  
 ![Z890_AORUS](assets/product-overclock-z890-master.png)
-
+*Bron: Gegenereerd met AI (Google Gemini)*
 
 ## Logo
 ![Main_Logo](assets/Main_logo.png)
@@ -158,8 +163,7 @@ Het kleurenpalet is samengesteld met behulp van [Coolors](https://coolors.co "Co
 
 ### Lettertypes
 
-Via [Google Fonts](https://google.com "Google Fonts") en [FontPair](https://fontpair.co "FontPair font combinations") is gekozen voor een moderne sans-serif lettertypes:
+Via [Google Fonts](https://google.com "Google Fonts") en [FontPair](https://fontpair.co "FontPair font combinations") is gekozen voor twee moderne schreefloze (sans-serif) lettertypes:
 
-* **Titels & Koppen:** **Space Grotesk** (Bold / SemiBold) – Een strak en technisch lettertype dat goed past bij computerhardware.
-* **Broodtekst & Specificaties:** **Inter** (Regular / Medium) – Een zeer goed leesbaar schermlettertype voor productomschrijvingen en specificaties.
-
+* **Titels & Koppen:** **Chakra Petch** (SemiBold / Bold) – Een strak, hoekig en technisch lettertype dat goed past bij computerhardware en overklokken.
+* **Broodtekst & Specificaties:** **Plus Jakarta Sans** (Regular / Medium) – Een zeer goed leesbaar schermlettertype voor productomschrijvingen en specificaties.
