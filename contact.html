@@ -8,7 +8,9 @@
     <link rel="stylesheet" href="./css/normalize.css" />
     <link rel="stylesheet" href="./css/general.css" />
     <link rel="stylesheet" href="./css/contact.css" />
+    <script src="./js/contact.js" defer></script>
   </head>
+
   <body>
     <header>
       <h1>
@@ -30,12 +32,16 @@
         <span class="eyebrow">Contact</span>
         <h2>Bezoek onze winkels</h2>
 
-        <div id="map" class="mapPlaceholder" role="img" aria-label="Kaart met 2 winkellocaties van VRM Vault">
-          <span>KAART - 2 WINKELLOCATIES</span>
-        </div>
+        <div
+          id="map"
+          class="mapContainer"
+          role="region"
+          aria-label="Kaart met 2 winkellocaties van VRM Vault"
+        ></div>
 
         <p class="storeInfo">
-          Noorderplaats 2, 2000 Antwerpen &amp; Meir 48, 2000 Antwerpen — Open ma–za van 10:00 tot 18:00
+          Noorderplaats 2, 2000 Antwerpen &amp; Meir 48, 2000 Antwerpen — Open
+          ma–za van 10:00 tot 18:00
         </p>
       </section>
 
@@ -51,15 +57,24 @@
 
             <div class="formGroup">
               <label for="senderEmail">E-mail</label>
-              <input type="email" id="senderEmail" name="senderEmail" required />
+              <input
+                type="email"
+                id="senderEmail"
+                name="senderEmail"
+                required
+              />
             </div>
           </div>
 
           <div class="formGroup">
             <label for="recipient">Sturen naar</label>
             <select id="recipient" name="recipient" required>
-              <option value="websitebouwer">Websitebouwer (Sander Debeuckelaer)</option>
-              <option value="winkelbeheerder">Verantwoordelijke van de webshop</option>
+              <option value="websitebouwer">
+                Websitebouwer (Sander Debeuckelaer)
+              </option>
+              <option value="winkelbeheerder">
+                Verantwoordelijke van de webshop
+              </option>
             </select>
           </div>
 
@@ -71,9 +86,12 @@
           <button type="submit" class="btnSubmit">Bericht versturen</button>
         </form>
 
-        <div id="confirmationMessage" class="confirmationMessage">
+        <div id="confirmationMessage" class="confirmationMessage hidden">
           <h4>Bericht verzonden</h4>
-          <p>Bedankt voor je bericht! We nemen zo snel mogelijk contact met je op.</p>
+          <p>
+            Bedankt voor je bericht! We nemen zo snel mogelijk contact met je
+            op.
+          </p>
         </div>
       </section>
     </main>

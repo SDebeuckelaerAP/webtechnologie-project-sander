@@ -4045,3 +4045,86 @@
 {"ts":"2026-12-26T15:00:53.415Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-apex.png","status":304,"duration_ms":0}}
 {"ts":"2026-12-26T15:00:53.415Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-master.png","status":304,"duration_ms":0}}
 {"ts":"2026-12-26T15:00:53.429Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:40.077Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:40.107Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:40.108Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:40.108Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/home.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:40.109Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:40.109Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/ZelfFoto.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:40.109Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-gaming-x870e.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:40.112Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-apex.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:40.112Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-wrx90.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:40.241Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c321","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:01:40.634Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c320"}}
+{"ts":"2026-12-26T15:01:42.395Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/product-x870e.html","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:42.420Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:42.420Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:42.421Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:42.421Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/product.css","status":200,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:42.421Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-gaming-x870e.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:42.554Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c322","url":"http://localhost:5500/product-x870e.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:01:45.034Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c321"}}
+{"ts":"2026-12-26T15:01:46.051Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c323","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:01:46.504Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/product-x870e.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:46.528Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:46.529Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:46.529Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/product.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:46.529Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:46.529Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-gaming-x870e.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:46.665Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c324","url":"http://localhost:5500/product-x870e.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:01:51.246Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/contact.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:51.270Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:51.270Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:51.273Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/contact.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:51.274Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:51.400Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c325","url":"http://localhost:5500/contact.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[641,624]}}
+{"ts":"2026-12-26T15:01:56.076Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/index.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:56.102Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:56.102Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:56.102Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/home.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:56.102Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:56.103Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/ZelfFoto.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:56.104Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-gaming-x870e.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:56.106Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-apex.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:56.106Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-wrx90.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:01:56.244Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c326","url":"http://localhost:5500/index.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:03:00.215Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c325"}}
+{"ts":"2026-12-26T15:03:00.217Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c324"}}
+{"ts":"2026-12-26T15:03:00.218Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c323"}}
+{"ts":"2026-12-26T15:03:00.219Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c322"}}
+{"ts":"2026-12-26T15:03:57.858Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/product-x870e.html","status":304,"duration_ms":1}}
+{"ts":"2026-12-26T15:03:57.900Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":1}}
+{"ts":"2026-12-26T15:03:57.900Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:03:57.900Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/product.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:03:57.900Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:03:57.900Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-gaming-x870e.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:03:58.048Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c327","url":"http://localhost:5500/product-x870e.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:04:00.393Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/shop.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.419Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.419Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.419Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/shop.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.422Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":1}}
+{"ts":"2026-12-26T15:04:00.422Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/shop.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.539Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-wrx90.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.539Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-trx50.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.539Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c328","url":"http://localhost:5500/shop.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:04:00.540Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-server-w680.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.540Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-gaming-x870e.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.541Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-apex.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.542Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-master.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.795Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/shop.html","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.799Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c328"}}
+{"ts":"2026-12-26T15:04:00.820Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/general.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.820Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/normalize.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.820Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/css/shop.css","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.821Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/Nav_Logo.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.821Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/js/shop.js","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.822Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-gaming-x870e.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.822Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-wrx90.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.824Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-workstation-trx50.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.825Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-server-w680.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.825Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-apex.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.825Z","session":"20261225-111941","kind":"http_request","data":{"method":"GET","path":"/assets/product-overclock-z890-master.png","status":304,"duration_ms":0}}
+{"ts":"2026-12-26T15:04:00.950Z","session":"20261225-111941","kind":"ws_connect","data":{"client_id":"c329","url":"http://localhost:5500/shop.html","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36","viewport":[1280,631]}}
+{"ts":"2026-12-26T15:05:21.229Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c327"}}
+{"ts":"2026-12-26T15:05:21.230Z","session":"20261225-111941","kind":"ws_disconnect","data":{"client_id":"c326"}}
